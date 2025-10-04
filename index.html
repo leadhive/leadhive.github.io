@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeadHive - Exclusive Business Growth Leads</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:"Poppins",sans-serif; }
+    body { background:#f9fafc; color:#333; line-height:1.6; }
+    header { background:linear-gradient(135deg,#3b82f6,#06b6d4); color:white; padding:3rem 1rem; text-align:center; }
+    header h1 { font-size:2.8rem; font-weight:700; animation:fadeInDown 1s ease-in-out; }
+    header p { font-size:1.2rem; margin-top:0.8rem; animation:fadeInUp 1.2s ease-in-out; }
+    .btn { display:inline-block; background:#3b82f6; color:white; padding:0.9rem 1.7rem; border-radius:30px; text-decoration:none; transition:0.3s; font-weight:600; }
+    .btn:hover { background:#2563eb; transform:scale(1.05); }
+    .container { max-width:1100px; margin:auto; padding:3rem 1rem; }
+    section { margin:3rem 0; text-align:center; }
+    section h2 { font-size:2rem; margin-bottom:1rem; color:#111827; }
+    .services, .pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.5rem; margin-top:2rem; }
+    .card { background:white; padding:2rem; border-radius:15px; box-shadow:0 4px 12px rgba(0,0,0,0.08); transition:0.3s; }
+    .card:hover { transform:translateY(-5px); box-shadow:0 6px 16px rgba(0,0,0,0.15); }
+    .highlight { color:#3b82f6; font-weight:bold; }
+    .testimonials { background:#f3f4f6; padding:3rem 1rem; border-radius:15px; margin-top:2rem; }
+    .testimonial { background:white; padding:1.5rem; margin:1rem; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.05); }
+    .testimonial p { font-style:italic; }
+    .price { font-size:1.5rem; color:#3b82f6; margin:1rem 0; }
+    .leads { font-size:1rem; color:#111827; }
+    footer { background:#1f2937; color:white; padding:2rem 1rem; text-align:center; margin-top:3rem; }
+    form { max-width:600px; margin:2rem auto; background:white; padding:2rem; border-radius:15px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    form input, form textarea { width:100%; padding:0.9rem; margin:0.5rem 0; border:1px solid #ccc; border-radius:8px; }
+    form button { background:#3b82f6; color:white; padding:0.9rem 1.5rem; border:none; border-radius:8px; cursor:pointer; transition:0.3s; font-weight:600; }
+    form button:hover { background:#2563eb; }
+    @keyframes fadeInDown { from{opacity:0;transform:translateY(-30px);} to{opacity:1;transform:translateY(0);} }
+    @keyframes fadeInUp { from{opacity:0;transform:translateY(30px);} to{opacity:1;transform:translateY(0);} }
+    @media(max-width:768px){ header h1{font-size:2rem;} section h2{font-size:1.5rem;} }
+  
+   /* Loader Overlay */
+  .loader-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background: rgba(255, 255, 255, 0.8);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    backdrop-filter: blur(3px);
+  }
+
+  /* Spinner */
+  .loader {
+    border: 6px solid #e5e7eb;
+    border-top: 6px solid #3b82f6;
+    border-radius: 50%;
+    width: 60px; height: 60px;
+    animation: spin 1s linear infinite;
+  }
+
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <h1>LeadHive</h1>
+    <p>Exclusive, Verified Leads That Power Serious Business Growth 🚀</p>
+    <a href="#pricing" class="btn">View Pricing</a>
+  </header>
+
+  <div class="container">
+
+    <!-- Services -->
+    <section id="services">
+      <h2>We Deliver Premium Leads In</h2>
+      <div class="services">
+        <div class="card"><h3>Cleaning Businesses</h3><p>Verified homeowners actively seeking cleaning services.</p></div>
+        <div class="card"><h3>Marketing Agencies</h3><p>Businesses ready for branding & campaigns.</p></div>
+        <div class="card"><h3>Web Development</h3><p>Entrepreneurs & SMEs needing websites & apps.</p></div>
+        <div class="card"><h3>AI & Tech Services</h3><p>Startups seeking cutting-edge AI solutions.</p></div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+      <h2>Pricing Plans</h2>
+      <p>Choose the plan that matches your business goals. All leads are <span class="highlight">exclusive & verified</span>.</p>
+      <div class="pricing">
+        <div class="card">
+          <h3>City Pack</h3>
+          <p class="price"> $300</p>
+          <p class="leads">~1,000 exclusive leads</p>
+          <a href="#contact" class="btn">Get Started</a>
+        </div>
+        <div class="card">
+          <h3>Multi-City Growth</h3>
+          <p class="price"> $900</p>
+          <p class="leads">~3,500 exclusive leads</p>
+          <a href="#contact" class="btn">Get Started</a>
+        </div>
+        <div class="card">
+          <h3>Nationwide Scale</h3>
+          <p class="price">$2,400</p>
+          <p class="leads">~10,000+ exclusive leads</p>
+          <a href="#contact" class="btn">Get Started</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section>
+      <h2>Client Success Stories</h2>
+      <div class="testimonials">
+        <div class="testimonial"><p>"LeadHive helped us secure 20+ new clients in Toronto in weeks. ROI was 7x our spend."</p><strong>- Sarah, Cleaning Business Owner</strong></div>
+        <div class="testimonial"><p>"We scaled our agency by 3x. These aren’t just leads, they’re ready-to-close opportunities."</p><strong>- Mark, Agency Founder</strong></div>
+        <div class="testimonial"><p>"Exclusivity matters. We’re not competing with 5 other companies for the same client."</p><strong>- Priya, Startup Founder</strong></div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact">
+      <h2>Submit your requirments </h2>
+      <form id="leadForm" name="submit-to-google-sheet">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="number" name="number" id="number" placeholder="Your WhatsApp Number (optional)">
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="query" rows="5" placeholder="Your Query" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+
+
+       <!-- Loader -->
+  <div id="loader" class="loader-overlay">
+    <div class="loader"></div>
+  </div>
+
+
+      <p id="msg" style="margin-top:1rem; font-weight:bold;"></p>
+    </section>
+
+  </div>
+
+  <footer>
+    <h3>LeadHive</h3>
+    <p>Exclusive | Verified | Conversion-Focused Leads</p>
+    <p>© 2023 LeadHive. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+  // Replace this with your Google Apps Script deployment URL
+  const scriptURL = 'https://script.google.com/macros/s/AKfycby0KZXxTuNZiZDgtbvkXyepCcnvjqZ_ff6M8oAh478mxL5z7v__0x6U23Asw4c5fj5n/exec';
+  const form = document.forms['submit-to-google-sheet'];
+  const loader = document.getElementById('loader');
+  const msg = document.getElementById('msg');
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+
+    // Show loader
+    loader.style.display = 'flex';
+    msg.innerText = '';
+
+    fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+      .then(response => {
+        loader.style.display = 'none';
+        msg.style.color = 'green';
+        msg.innerText = '✅ Your message has been sent successfully! Our team will reach out soon.';
+        form.reset();
+      })
+      .catch(error => {
+        loader.style.display = 'none';
+        msg.style.color = 'red';
+        msg.innerText = '❌ Something went wrong. Please try again later.';
+        console.error('Error!', error.message);
+      });
+  });
+
+ 
+</script>
+
+</body>
+</html>
